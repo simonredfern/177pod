@@ -38,16 +38,15 @@ a:hover { color: var(--accent); }
 .wrap { max-width: 760px; margin: 0 auto; padding: 0 22px; }
 
 /* Header */
-.hero { padding: 72px 0 40px; border-bottom: 1px solid var(--line); margin-bottom: 48px; }
+.hero { padding: 48px 0 36px; border-bottom: 1px solid var(--line); margin-bottom: 48px; }
 
 .wordmark {
   margin: 0 0 20px;
-  font-size: clamp(64px, 16vw, 128px);
+  font-size: 40px;
   font-weight: 800;
-  letter-spacing: -0.04em;
-  line-height: 0.9;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
 }
-.wordmark span { color: var(--accent); }
 
 .lead { margin: 0 0 6px; font-size: 21px; color: var(--muted); }
 
