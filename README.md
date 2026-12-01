@@ -43,3 +43,7 @@ Repo → **Settings → Pages** → *Build and deployment* → Source: **Deploy 
 Repo → **Settings → Pages → Custom domain** → enter `177pod.com` → Save. Wait for the DNS check to pass (minutes to a few hours), then tick **Enforce HTTPS**.
 
 The `docs/CNAME` file already holds the domain, so Pages keeps the setting across pushes. Once the site is live on GitHub Pages, cancel the Super subscription.
+
+## Licence
+
+GNU Affero General Public License v3.0. See [LICENSE](LICENSE).
